@@ -1,0 +1,36 @@
+{
+  "version": "2026-04-06",
+  "updated": "2026-04-06T12:00:00Z",
+  "platforms": {
+    "claude": {
+      "user": [".font-user-message", "[data-testid='user-message']", "[class*='font-user-message']"],
+      "ai": [".font-claude-response", "[class*='font-claude-response']"],
+      "observer": ["main", "[class*='overflow-y-auto']"]
+    },
+    "chatgpt": {
+      "user": ["[data-message-author-role='user']", "[class*='user-message']"],
+      "ai": ["[data-message-author-role='assistant']", "[class*='assistant-message']", "[class*='markdown']"],
+      "observer": ["main", "[class*='conversation']"]
+    },
+    "gemini": {
+      "user": ["[class*='user-query']", "[class*='user-message']", "[class*='query-content']"],
+      "ai": ["[class*='model-response']", "[class*='response-container']", "[class*='markdown']"],
+      "observer": ["main", "[class*='conversation']"]
+    },
+    "perplexity": {
+      "user": ["[class*='user-message']", "[class*='UserMessage']", "[class*='user-query']"],
+      "ai": ["[class*='prose']", "[class*='AnswerBody']", "[class*='response-text']"],
+      "observer": ["main", "[class*='thread']"]
+    },
+    "kimi": {
+      "user": [".chat-content-item-user", "[class*='chat-content-item-user']", "[class*='userMessage']"],
+      "ai": [".chat-content-item-assistant", "[class*='chat-content-item-assistant']", "[class*='assistantMessage']"],
+      "observer": [".chat-content-list", ".chat-content", "main"]
+    },
+    "qwen": {
+      "user": [".chat-content-item-user", ".qwen-chat-message.chat-content-item-user", "[class*='chat-content-item-user']"],
+      "ai": [".qwen-chat-message-assistant", ".chat-response-message", "[class*='chat-content-item-assistant']"],
+      "observer": [".chat-messages", ".chat-content", "main"]
+    }
+  }
+}
