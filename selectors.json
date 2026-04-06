@@ -1,6 +1,6 @@
 {
-  "version": "2026-04-06",
-  "updated": "2026-04-06T12:00:00Z",
+  "version": "2026-04-06-v2",
+  "updated": "2026-04-06T18:00:00Z",
   "platforms": {
     "claude": {
       "user": [".font-user-message", "[data-testid='user-message']", "[class*='font-user-message']"],
@@ -13,9 +13,9 @@
       "observer": ["main", "[class*='conversation']"]
     },
     "gemini": {
-      "user": ["[class*='user-query']", "[class*='user-message']", "[class*='query-content']"],
-      "ai": ["[class*='model-response']", "[class*='response-container']", "[class*='markdown']"],
-      "observer": ["main", "[class*='conversation']"]
+      "user": ["user-query-content", "[class*='user-query-content']", "user-query"],
+      "ai": ["model-response", ".model-response-text", "message-content"],
+      "observer": ["infinite-scroller", "conversation-container", "chat-app", "main"]
     },
     "perplexity": {
       "user": ["[class*='user-message']", "[class*='UserMessage']", "[class*='user-query']"],
