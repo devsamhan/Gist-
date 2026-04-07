@@ -1,6 +1,6 @@
 {
-  "version": "2026-04-06-v2",
-  "updated": "2026-04-06T18:00:00Z",
+  "version": "2026-04-07-v3",
+  "updated": "2026-04-07T20:00:00Z",
   "platforms": {
     "claude": {
       "user": [".font-user-message", "[data-testid='user-message']", "[class*='font-user-message']"],
@@ -18,9 +18,9 @@
       "observer": ["infinite-scroller", "conversation-container", "chat-app", "main"]
     },
     "perplexity": {
-      "user": ["[class*='user-message']", "[class*='UserMessage']", "[class*='user-query']"],
-      "ai": ["[class*='prose']", "[class*='AnswerBody']", "[class*='response-text']"],
-      "observer": ["main", "[class*='thread']"]
+      "user": ["h1[class*='font-display']", "[class*='QueryHeader']", "[class*='UserQuery']", "div[class*='query']:not([class*='query-button'])", "[data-testid*='query']"],
+      "ai": ["[id^='markdown-content']", "div[class*='prose']", "[class*='AnswerContent']", "[data-testid*='answer']", "[class*='answer']:not([class*='answer-button'])"],
+      "observer": ["main", "[class*='thread']", "[class*='ConversationContainer']"]
     },
     "kimi": {
       "user": [".chat-content-item-user", "[class*='chat-content-item-user']", "[class*='userMessage']"],
